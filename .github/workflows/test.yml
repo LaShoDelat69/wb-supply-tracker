@@ -1,0 +1,38 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  mock-run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Run pipeline in mock mode
+        run: python main.py --mode mock
+
+      - name: Verify output produced
+        run: |
+          ls -la output/
+          test -n "$(ls output/supply_tracker_mock_*.xlsx 2>/dev/null)" \
+            && echo "OK: report generated" \
+            || (echo "FAIL: no xlsx produced" && exit 1)
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: supply-tracker-report
+          path: output/*.xlsx

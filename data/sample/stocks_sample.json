@@ -1,0 +1,44 @@
+[
+  {
+    "lastChangeDate": "2026-05-19T00:00:00",
+    "warehouseName": "Коледино",
+    "supplierArticle": "ART-003",
+    "nmId": 100002000,
+    "barcode": "200000100002000",
+    "techSize": "41",
+    "quantity": 32,
+    "inWayToClient": 0,
+    "inWayFromClient": 0,
+    "quantityFull": 32,
+    "Price": 1500,
+    "Discount": 30
+  },
+  {
+    "lastChangeDate": "2026-05-19T00:00:00",
+    "warehouseName": "Коледино",
+    "supplierArticle": "ART-003",
+    "nmId": 100002001,
+    "barcode": "200000100002001",
+    "techSize": "42",
+    "quantity": 34,
+    "inWayToClient": 0,
+    "inWayFromClient": 0,
+    "quantityFull": 34,
+    "Price": 1500,
+    "Discount": 30
+  },
+  {
+    "lastChangeDate": "2026-05-19T00:00:00",
+    "warehouseName": "Коледино",
+    "supplierArticle": "ART-003",
+    "nmId": 100002002,
+    "barcode": "200000100002002",
+    "techSize": "39",
+    "quantity": 39,
+    "inWayToClient": 0,
+    "inWayFromClient": 0,
+    "quantityFull": 39,
+    "Price": 1500,
+    "Discount": 30
+  }
+]

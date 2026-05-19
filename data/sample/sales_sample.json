@@ -1,0 +1,50 @@
+[
+  {
+    "saleID": "S0000000001",
+    "srid": "srid-000000000001",
+    "date": "2026-04-02T00:00:00",
+    "lastChangeDate": "2026-04-02T00:00:00",
+    "incomeID": 9000000,
+    "nmId": 100002000,
+    "supplierArticle": "ART-003",
+    "techSize": "39",
+    "barcode": "200000100002000",
+    "warehouseName": "Коледино",
+    "totalPrice": 828,
+    "priceWithDisc": 579.5999999999999,
+    "forPay": 496.79999999999995,
+    "finishedPrice": 579.5999999999999
+  },
+  {
+    "saleID": "S0000000002",
+    "srid": "srid-000000000002",
+    "date": "2026-01-09T00:00:00",
+    "lastChangeDate": "2026-01-09T00:00:00",
+    "incomeID": 9000000,
+    "nmId": 100002000,
+    "supplierArticle": "ART-003",
+    "techSize": "39",
+    "barcode": "200000100002000",
+    "warehouseName": "Коледино",
+    "totalPrice": 780,
+    "priceWithDisc": 546.0,
+    "forPay": 468.0,
+    "finishedPrice": 546.0
+  },
+  {
+    "saleID": "R0000000055",
+    "srid": "srid-000000000055",
+    "date": "2026-05-17T00:00:00",
+    "lastChangeDate": "2026-05-17T00:00:00",
+    "incomeID": 9000000,
+    "nmId": 100002000,
+    "supplierArticle": "ART-003",
+    "techSize": "39",
+    "barcode": "200000100002000",
+    "warehouseName": "Коледино",
+    "totalPrice": 0,
+    "priceWithDisc": 0,
+    "forPay": 0,
+    "finishedPrice": 0
+  }
+]

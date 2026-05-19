@@ -1,0 +1,47 @@
+[
+  {
+    "incomeId": 9000000,
+    "number": "WB-2026000",
+    "date": "2025-11-20T00:00:00",
+    "lastChangeDate": "2025-11-22T00:00:00",
+    "dateClose": "2025-11-22T00:00:00",
+    "warehouseName": "Коледино",
+    "nmId": 100002000,
+    "supplierArticle": "ART-003",
+    "techSize": "39",
+    "barcode": "200000100002000",
+    "quantity": 95,
+    "totalPrice": 211660,
+    "status": "Принято"
+  },
+  {
+    "incomeId": 9000000,
+    "number": "WB-2026000",
+    "date": "2025-11-20T00:00:00",
+    "lastChangeDate": "2025-11-22T00:00:00",
+    "dateClose": "2025-11-22T00:00:00",
+    "warehouseName": "Коледино",
+    "nmId": 100002001,
+    "supplierArticle": "ART-003",
+    "techSize": "41",
+    "barcode": "200000100002001",
+    "quantity": 24,
+    "totalPrice": 14928,
+    "status": "Принято"
+  },
+  {
+    "incomeId": 9000000,
+    "number": "WB-2026000",
+    "date": "2025-11-20T00:00:00",
+    "lastChangeDate": "2025-11-22T00:00:00",
+    "dateClose": "2025-11-22T00:00:00",
+    "warehouseName": "Коледино",
+    "nmId": 100002002,
+    "supplierArticle": "ART-003",
+    "techSize": "42",
+    "barcode": "200000100002002",
+    "quantity": 31,
+    "totalPrice": 43245,
+    "status": "Принято"
+  }
+]
